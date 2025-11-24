@@ -1,0 +1,40 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# Visual Studio / Rider / VSCode
+.vscode/
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+# OS
+.DS_Store
+._*
+Thumbs.db
+
+# Unity Asset Store tools
+/Assets/AssetStoreTools*
+
+# Memory snapshots
+*.memsnap
+
+# Ignore local persistent data
+/Assets/StreamingAssets/
+
+# Git LFS pointer files are fine (we will track binaries with LFS)
+
